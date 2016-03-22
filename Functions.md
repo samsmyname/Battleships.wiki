@@ -1,5 +1,5 @@
-Functions
+**Functions**
 
-Working:
+**Working:**
 
-Not Working:
+**Not Working:**
