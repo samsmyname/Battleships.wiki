@@ -1,8 +1,34 @@
 Coding Standards in C# for Battleships:
 
 ###Camel Case###
+Writing compound words or phrases such that each word or abbreviation begins with a capital letter.
+
+Identifier types that must follow this convention:
+* Local Variable
+* Parameter
 
 ###Pascal Case###
+Similar to Camel Case but the first letter __must__ be uppercase.
+
+Identifier types that must follow this convention:
+* Class
+* Attribute Class
+* Exception Class
+* Enumeration type
+* Event
+* Interface
+* Method
+* Namespace
+* Private Instance Field
+* Property
+* Public Instance Field
+* Protected Instance Field
+
+###All Uppercase###
+
+Identifier types that must follow this convention:
+* Constant
+
 
 ###Appropriate Naming conventions including:
 
