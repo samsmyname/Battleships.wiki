@@ -4,7 +4,7 @@ Coding Standards in C# for Battleships:
 
 ###Pascal Case###
 
-###Appropriate Naming conventions including:### 
+###Appropriate Naming conventions including:
 
 **Word Choice**
 Do not use names that require case sensitivity to be distinguished.
