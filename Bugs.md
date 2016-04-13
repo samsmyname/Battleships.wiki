@@ -1,1 +1,0 @@
-List of known bugs existing in current version of battleships:
