@@ -1,27 +1,27 @@
-# Game starts
+### Game starts
 
 Working
 
-# Main Menu
+### Main Menu
 
 Working
 
-# Score Screen
+### Score Screen
 
 Working
 
-# Setup screen
+### Setup screen
 
 Crashes game
 
-# Ship Placement Screen
+### Ship Placement Screen
 
 Contains bugs
 
-# Game Screen
+### Game Screen
 
 Crashes at a certain point under certain circumstances (Stack Overflow Exception)
 
-# Game Over Screen
+### Game Over Screen
 
 Unknown
