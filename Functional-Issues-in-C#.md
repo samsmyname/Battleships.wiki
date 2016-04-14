@@ -16,7 +16,8 @@ Crashes game
 
 ### Ship Placement Screen
 
-Contains bugs
+-Ship placement is off in the y-axis by 5.
+-Cannot click buttons in most cases due to game thinking user is placing a ship incorrectly
 
 ### Game Screen
 
